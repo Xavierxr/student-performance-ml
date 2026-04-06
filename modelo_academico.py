@@ -9,9 +9,6 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.linear_model import LinearRegression
 from sklearn.ensemble import RandomForestRegressor
 
-# ─────────────────────────────────────────────────────────────
-# CÓDIGO ORIGINAL DEL AVANCE III — SIN MODIFICACIONES
-# ─────────────────────────────────────────────────────────────
 
 df = pd.read_csv(r"StudentPerformanceFactors.csv")
 
@@ -53,9 +50,7 @@ with open("metricas_modelos.json", "w") as f:
 print("Métricas calculadas y guardadas en metricas_modelos.json")
 print(json.dumps(resultados_finales, indent=4))
 
-# ─────────────────────────────────────────────────────────────
-# NUEVO — GENERACIÓN AUTOMÁTICA DEL REPORTE HTML (Req. D)
-# ─────────────────────────────────────────────────────────────
+
 
 fecha = datetime.now().strftime("%d/%m/%Y %H:%M:%S")
 
